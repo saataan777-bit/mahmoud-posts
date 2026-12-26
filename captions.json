@@ -1,0 +1,926 @@
+{
+ "p1": {
+  "caption": null,
+  "text": null
+ },
+ "p2": {
+  "caption": null,
+  "text": null
+ },
+ "p3": {
+  "caption": null,
+  "text": null
+ },
+ "p4": {
+  "caption": null,
+  "text": null
+ },
+ "p5": {
+  "caption": null,
+  "text": null
+ },
+ "p6": {
+  "caption": null,
+  "text": null
+ },
+ "p7": {
+  "caption": null,
+  "text": null
+ },
+ "p8": {
+  "caption": null,
+  "text": null
+ },
+ "p9": {
+  "caption": null,
+  "text": null
+ },
+ "p10": {
+  "caption": null,
+  "text": null
+ },
+ "p11": {
+  "caption": null,
+  "text": null
+ },
+ "p12": {
+  "caption": null,
+  "text": null
+ },
+ "p13": {
+  "caption": null,
+  "text": null
+ },
+ "p14": {
+  "caption": null,
+  "text": null
+ },
+ "p15": {
+  "caption": null,
+  "text": null
+ },
+ "p16": {
+  "caption": null,
+  "text": null
+ },
+ "p17": {
+  "caption": null,
+  "text": null
+ },
+ "p18": {
+  "caption": null,
+  "text": null
+ },
+ "p19": {
+  "caption": null,
+  "text": null
+ },
+ "p20": {
+  "caption": null,
+  "text": null
+ },
+ "p21": {
+  "caption": null,
+  "text": null
+ },
+ "p22": {
+  "caption": null,
+  "text": null
+ },
+ "p23": {
+  "caption": null,
+  "text": null
+ },
+ "p24": {
+  "caption": null,
+  "text": null
+ },
+ "p25": {
+  "caption": null,
+  "text": null
+ },
+ "p26": {
+  "caption": null,
+  "text": null
+ },
+ "p27": {
+  "caption": null,
+  "text": null
+ },
+ "p28": {
+  "caption": null,
+  "text": null
+ },
+ "p29": {
+  "caption": null,
+  "text": null
+ },
+ "p30": {
+  "caption": null,
+  "text": null
+ },
+ "p31": {
+  "caption": null,
+  "text": null
+ },
+ "p32": {
+  "caption": null,
+  "text": null
+ },
+ "p33": {
+  "caption": null,
+  "text": null
+ },
+ "p34": {
+  "caption": null,
+  "text": null
+ },
+ "p35": {
+  "caption": null,
+  "text": null
+ },
+ "p36": {
+  "caption": null,
+  "text": null
+ },
+ "p37": {
+  "caption": null,
+  "text": null
+ },
+ "p38": {
+  "caption": null,
+  "text": null
+ },
+ "p39": {
+  "caption": null,
+  "text": null
+ },
+ "p40": {
+  "caption": null,
+  "text": null
+ },
+ "p41": {
+  "caption": null,
+  "text": null
+ },
+ "p42": {
+  "caption": null,
+  "text": null
+ },
+ "p43": {
+  "caption": null,
+  "text": null
+ },
+ "p44": {
+  "caption": null,
+  "text": null
+ },
+ "p45": {
+  "caption": null,
+  "text": null
+ },
+ "p46": {
+  "caption": null,
+  "text": null
+ },
+ "p47": {
+  "caption": null,
+  "text": null
+ },
+ "p48": {
+  "caption": null,
+  "text": null
+ },
+ "p49": {
+  "caption": null,
+  "text": null
+ },
+ "p50": {
+  "caption": null,
+  "text": null
+ },
+ "p51": {
+  "caption": null,
+  "text": null
+ },
+ "p52": {
+  "caption": null,
+  "text": null
+ },
+ "p53": {
+  "caption": null,
+  "text": null
+ },
+ "p54": {
+  "caption": null,
+  "text": null
+ },
+ "p55": {
+  "caption": null,
+  "text": null
+ },
+ "p56": {
+  "caption": null,
+  "text": null
+ },
+ "p57": {
+  "caption": null,
+  "text": null
+ },
+ "p58": {
+  "caption": null,
+  "text": null
+ },
+ "p59": {
+  "caption": null,
+  "text": null
+ },
+ "p60": {
+  "caption": null,
+  "text": null
+ },
+ "p61": {
+  "caption": null,
+  "text": null
+ },
+ "p62": {
+  "caption": null,
+  "text": null
+ },
+ "p63": {
+  "caption": null,
+  "text": null
+ },
+ "p64": {
+  "caption": null,
+  "text": null
+ },
+ "p65": {
+  "caption": null,
+  "text": null
+ },
+ "p66": {
+  "caption": null,
+  "text": null
+ },
+ "p67": {
+  "caption": null,
+  "text": null
+ },
+ "p68": {
+  "caption": null,
+  "text": null
+ },
+ "p69": {
+  "caption": null,
+  "text": null
+ },
+ "p70": {
+  "caption": null,
+  "text": null
+ },
+ "p71": {
+  "caption": null,
+  "text": null
+ },
+ "p72": {
+  "caption": null,
+  "text": null
+ },
+ "p73": {
+  "caption": null,
+  "text": null
+ },
+ "p74": {
+  "caption": null,
+  "text": null
+ },
+ "p75": {
+  "caption": null,
+  "text": null
+ },
+ "p76": {
+  "caption": null,
+  "text": null
+ },
+ "p77": {
+  "caption": null,
+  "text": null
+ },
+ "p78": {
+  "caption": null,
+  "text": null
+ },
+ "p79": {
+  "caption": null,
+  "text": null
+ },
+ "p80": {
+  "caption": null,
+  "text": null
+ },
+ "p81": {
+  "caption": null,
+  "text": null
+ },
+ "p82": {
+  "caption": null,
+  "text": null
+ },
+ "p83": {
+  "caption": null,
+  "text": null
+ },
+ "p84": {
+  "caption": null,
+  "text": null
+ },
+ "p85": {
+  "caption": null,
+  "text": null
+ },
+ "p86": {
+  "caption": null,
+  "text": null
+ },
+ "p87": {
+  "caption": null,
+  "text": null
+ },
+ "p88": {
+  "caption": null,
+  "text": null
+ },
+ "p89": {
+  "caption": null,
+  "text": null
+ },
+ "p90": {
+  "caption": null,
+  "text": null
+ },
+ "p91": {
+  "caption": null,
+  "text": null
+ },
+ "p92": {
+  "caption": null,
+  "text": null
+ },
+ "p93": {
+  "caption": null,
+  "text": null
+ },
+ "p94": {
+  "caption": null,
+  "text": null
+ },
+ "p95": {
+  "caption": null,
+  "text": null
+ },
+ "p96": {
+  "caption": null,
+  "text": null
+ },
+ "p97": {
+  "caption": null,
+  "text": null
+ },
+ "p98": {
+  "caption": null,
+  "text": null
+ },
+ "p99": {
+  "caption": null,
+  "text": null
+ },
+ "p100": {
+  "caption": null,
+  "text": null
+ },
+ "p101": {
+  "caption": null,
+  "text": null
+ },
+ "p102": {
+  "caption": null,
+  "text": null
+ },
+ "p103": {
+  "caption": null,
+  "text": null
+ },
+ "p104": {
+  "caption": null,
+  "text": null
+ },
+ "p105": {
+  "caption": null,
+  "text": null
+ },
+ "p106": {
+  "caption": null,
+  "text": null
+ },
+ "p107": {
+  "caption": null,
+  "text": null
+ },
+ "p108": {
+  "caption": null,
+  "text": null
+ },
+ "p109": {
+  "caption": null,
+  "text": null
+ },
+ "p110": {
+  "caption": null,
+  "text": null
+ },
+ "p111": {
+  "caption": null,
+  "text": null
+ },
+ "p112": {
+  "caption": null,
+  "text": null
+ },
+ "p113": {
+  "caption": "أنا مش منطوي ولا معقّد… أنا بس بطّلت أشارك في كلام ملوش أصل.\nمين فهمك غلط بسبب سكوتك؟\n#ما_وراء_الفكرة_والوعي #خواطر #كلام_يستاهل #وعي #سكوت",
+  "text": null
+ },
+ "p114": {
+  "caption": "اللي مش شايف اللي بتعمله، مش هيشوفه لو زوّدت.\nامتى آخر مرة مشيت من مكان حسّيت إنك مش متشاف فيه؟\n#ما_وراء_الفكرة_والوعي #خواطر #كلام_يستاهل #وعي #امشي",
+  "text": null
+ },
+ "p115": {
+  "caption": "اللي بيقلل منك، مش محتاج إنك تثبتله حاجة.\nسيبك من اللي بيقيسك على مزاجه.\nوإمتى آخر مرة سكتّ فيها وانت عارف إنك صح؟\n#ما_وراء_الفكرة_والوعي #الكرامة #الحدود #خواطر #وعي",
+  "text": null
+ },
+ "p116": {
+  "caption": "في ناس مش محتاجة إنقاذ، محتاجة حد يقف جنبها وهي بتغرق.\nوانت مش مسؤول تنقذ حد من نفسه.\nوإمتى آخر مرة حاولت تنقذ حد وانت اللي غرقت؟\n#ما_وراء_الفكرة_والوعي #الحدود #خواطر #وعي #سلام_النفس",
+  "text": null
+ },
+ "p117": {
+  "caption": "مش بمشي عشان أخليك تحس إنك غلط، بمشي لما الدرس يبقى ليّا أنا.\nواللي بعده مش شغلي.\nوإمتى آخر مرة مشيت وانت مش زعلان، بس خلصت؟\n#ما_وراء_الفكرة_والوعي #الحدود #خواطر #وعي #سلام_النفس",
+  "text": null
+ },
+ "p118": {
+  "caption": "السما دي مش عايزة منك حاجة.\nوكل اللي شايله في دماغك، من فوق هنا مش باين.\nوإمتى آخر مرة قعدت لوحدك كده من غير موبايل؟\n#ما_وراء_الفكرة_والوعي #خواطر #وعي #سكون #سلام_النفس",
+  "text": null
+ },
+ "p119": {
+  "caption": "مش كل حد عايز يوصلك بيستاهل يوصلك.\nوفي زعل أرحم من وصل.\nوإمتى آخر مرة بعدت عن حد وانت مرتاح؟\n#ما_وراء_الفكرة_والوعي #الحدود #خواطر #وعي #سلام_النفس",
+  "text": null
+ },
+ "p120": {
+  "caption": "اللي بيأذيك وانت بتحبه، محتاج مسافة مش تفسير.\nوالمسافة مش كره، دي راحة.\nومين اللي لسه واقف في حياتك ومحتاج مسافة؟\n#ما_وراء_الفكرة_والوعي #الحدود #خواطر #وعي #سلام_النفس",
+  "text": null
+ },
+ "p121": {
+  "caption": null,
+  "text": null
+ },
+ "p122": {
+  "caption": "في ناس بتفهم كل حاجة، وبعدين تقعد لوحدها.\nمش عشان حد وحش، عشان مفيش حد وصل معاها لنفس المكان.\nوانت، آخر مرة حد فهمك لآخر السكة؟\n\n#ما_وراء_الفكرة_والوعي #الوحدة #خواطر #وعي #سلام_النفس",
+  "text": null
+ },
+ "p123": {
+  "caption": "الصوت اللي بيفضل شغال بالليل\nهو اللي انت مش عايز تسمعه.\n\n#ما_وراء_الفكرة_والوعي #الليل #سلام_النفس #المرسى #خواطر",
+  "text": null
+ },
+ "p124": {
+  "caption": "في نسخة مني لسه واقفة في نص الطريق، وكل مرة بعدّي بأقول لها آسف.\nمش ندم، بس في حاجة اتأخرت.\n\n#ما_وراء_الفكرة_والوعي #الطريق #خواطر #سلام_داخلي",
+  "text": null
+ },
+ "p125": {
+  "caption": "في ناس ساكتة مش لأنها نسيت، لأنها فاكرة أكتر من اللازم.\nوالفرق بين السكاتين كبير.\n\n#ما_وراء_الفكرة_والوعي #السكوت #خواطر #سلام_داخلي",
+  "text": null
+ },
+ "p126": {
+  "caption": "اللي بتشوفوه مني ده اللي سمحت ليكم تشوفوه، مش كل اللي عندي.\nفي باب فيّا مقفول، ومش عشان حد مش قادر يفتحه، عشان أنا اللي مخليّه مقفول.\nواللي عنده مفتاحه قليل، وأنا عارف مين.\n\n#ما_وراء_الفكرة_والوعي #الحدود #الخصوصية #خواطر",
+  "text": null
+ },
+ "p127": {
+  "caption": "الصبح بيعدّي عليك وانت واقف.\nبتاكل، بتنام، بتتنفس — والباقي ماشي لوحده.\n\n#ما_وراء_الفكرة_والوعي #الروح #خواطر #سلام_داخلي",
+  "text": null
+ },
+ "p128": {
+  "caption": "اللي بتخسره وسط الطريق، أهون من اللي هتخسره من نفسك.\nوالمرايا اللي اتكسرت، مش هتقولك حاجة غير الحقيقة.\n\n#ما_وراء_الفكرة_والوعي #الحقيقة #خواطر #سلام_داخلي",
+  "text": null
+ },
+ "p129": {
+  "caption": "اللي في البوستر مش انت، ده اللي رسموه.\nوانت واقف جنبه، وباصص في حتة تانية خالص.\n\n#ما_وراء_الفكرة_والوعي #الصورة #خواطر #سلام_داخلي",
+  "text": null
+ },
+ "p130": {
+  "caption": "مفيش كلام هيفهمه اللي عمره ما جرّب.\nسيب اللي مش فاهم، وخُد اللي حسّ.\n\n#ما_وراء_الفكرة_والوعي #الوجع #الفهم #خواطر",
+  "text": null
+ },
+ "p131": {
+  "caption": "اللي بيقلّلك وانت موجود، مش هيعلى قيمتك وانت بعيد.\nسيب المكان، مش نفسك.\n\n#ما_وراء_الفكرة_والوعي #الاحترام #الحدود #خواطر",
+  "text": null
+ },
+ "p132": {
+  "caption": "ماحدش شاف اللي خسرته، ولا شاف اليوم اللي بعده.\nالفرق إنك بقيت واقف لوحدك، وبقيت مرتاح في الوقفة دي.\n\n#ما_وراء_الفكرة_والوعي #الخسارة #خواطر #وعي",
+  "text": null
+ },
+ "p133": {
+  "caption": "السرعة مش مقياس. اللي بيشوف أبعد بيمشي أبطأ، وبيمشي صح.\nاللي شفتهم وانت ساكت هو اللي خلاك توصل، مش اللي اتكلموا أسرع منك.\n\n#ما_وراء_الفكرة_والوعي #الوقت #الوعي #خواطر",
+  "text": null
+ },
+ "p134": {
+  "caption": "مش كل سؤال جاي عشان يفهم. فيه سؤال جاي يستنزفك وخلاص.\nالبديهي مبيتشرحش، واللي بيطلب شرحه مش محتاج الشرح، محتاج وقتك.\n\n#ما_وراء_الفكرة_والوعي #الحدود #الطاقة #خواطر",
+  "text": null
+ },
+ "p135": {
+  "caption": "مش هفضل أشرح نفسي لحد ما حد يقتنع.\nاللي عايز يشوف هيتفرج، وأنا هاخد راحتي بعيد.\n\n#ما_وراء_الفكرة_والوعي #الراحة #الحدود #خواطر",
+  "text": null
+ },
+ "p136": {
+  "caption": "في ناس مش بتاخد منك حاجة، هي بس بتخلّيك حاسس إنك مديون.\nالذنب اللي بيحسّسوك بيه مش دليل إنك غلطت، ده أداة.\n\n#ما_وراء_الفكرة_والوعي #الذنب #الحدود #خواطر",
+  "text": null
+ },
+ "p137": {
+  "caption": "الحد اللي حطيته مش هو اللي زعّله، هو كان متضايق إنه بقى فيه حد أصلاً.\nمش كل زعل معناه إنك غلطت.\n\n#ما_وراء_الفكرة_والوعي #الحدود #الاحترام #خواطر",
+  "text": null
+ },
+ "p138": {
+  "caption": "الكرسي الفاضي مش بيوجع في أول يوم، بيوجع بعد شهر لما تلاقي نفسك بتعدي عليه من غير ما تبص.\nولو بقيت مرتاح لغياب حد، خد بالك: ده مش سلام، ده تعب اتعود.\n\n#ما_وراء_الفكرة_والوعي #الغياب #خواطر #وعي",
+  "text": null
+ },
+ "p139": {
+  "caption": "اللي مشي مكانش بيهرب من حاجة، كان بيهرب من نسخة كان هيبقى مجبر يعيشها.\nالمسافة مش في الكيلومترات، المسافة في القرار.\n\n#ما_وراء_الفكرة_والوعي #قرارات #خواطر #وعي",
+  "text": null
+ },
+ "p140": {
+  "caption": "اللي بيحس بجد مش محتاج يتكلم حلو، كلامه بيبان في اللي بيعمله.\nوخد بالك من اللي كلامه حلو في كل مرة: ساعات ده مش إحساس، ده تدريب.\n\n#ما_وراء_الفكرة_والوعي #العلاقات #خواطر #وعي",
+  "text": null
+ },
+ "p141": {
+  "caption": "الخسارة الحقيقية مش اللي بيمشي.\nاللي يقعد جنبك ويستنى فيك تقع، وأول ما تشوفه بترتاح.\n\n#ما_وراء_الفكرة_والوعي #الخسارة #خواطر #وعي",
+  "text": null
+ },
+ "p142": {
+  "caption": null,
+  "text": null
+ },
+ "p143": {
+  "caption": null,
+  "text": null
+ },
+ "p144": {
+  "caption": null,
+  "text": null
+ },
+ "p145": {
+  "caption": null,
+  "text": null
+ },
+ "p146": {
+  "caption": null,
+  "text": null
+ },
+ "p147": {
+  "caption": "مش كل مرة تكمّل فيها تكون قوية.\nساعات أقوى حاجة تعملها إنك تسيب مكان مش بتاعك وتمشي.\n\n#ما_وراء_الفكرة_والوعي #خواطر #وعي",
+  "text": "فيه لحظة بتيجي بعد ما تتعب خالص\nمش بتنكسر، بتصحى\nوبتبطّل تدوّر لهم أعذار\nوبتعرف إن صبرك مش التزام إنك تفضل\nولما الاستنزاف يوصل لآخره،\nالمشي بيبقى نجاة مش خسارة."
+ },
+ "p148": {
+  "caption": "مش كل حاجة مش شايفها تبقى مش موجودة.\nفيه حاجات بتفضل معاك وإنت مغمّض.\n\n#ما_وراء_الفكرة_والوعي #خواطر #وعي",
+  "text": "تقدر تقفل عينيك وتعدّي\nوتقول مش شايف حاجة\nبس قولّي، إزاي هتعدّي اللي بتشوفه وانت مغمّض؟\nالعين بتقفل، واللي جواك مش بيقفل."
+ },
+ "p149": {
+  "caption": "اللي يستاهل مش محتاج تفضل تشرحله.\nوالباقي مهما رجع بنفس الكلام، أفعاله بتقول الحقيقة.\n\n#ما_وراء_الفكرة_والوعي #خواطر #وعي",
+  "text": "الصدفة لو اتكررت مش صدفة\nوالغلطة اللي مش مقصودة مش بتتعاد\nأنا بس بقيت مش بحطّ طاقتي في حد مش مستاهل\nواللي شاريك هيبان في أفعاله، مش في كلامه."
+ },
+ "p150": {
+  "caption": "مش كل واحد ساكن معناه إنه مرتاح. في ناس بتحترق سنين وبتتعلم تعيش بالدخان.\n\n#ما_وراء_الفكرة_والوعي #خواطر #اقتباسات #كلام_يستاهل #وعي",
+  "text": null
+ },
+ "p151": {
+  "caption": null,
+  "text": null
+ },
+ "p152": {
+  "caption": null,
+  "text": null
+ },
+ "p153": {
+  "caption": null,
+  "text": null
+ },
+ "p154": {
+  "caption": null,
+  "text": null
+ },
+ "p155": {
+  "caption": null,
+  "text": null
+ },
+ "p156": {
+  "caption": null,
+  "text": null
+ },
+ "p157": {
+  "caption": null,
+  "text": null
+ },
+ "p158": {
+  "caption": null,
+  "text": null
+ },
+ "p159": {
+  "caption": null,
+  "text": null
+ },
+ "p160": {
+  "caption": null,
+  "text": null
+ },
+ "p161": {
+  "caption": null,
+  "text": null
+ },
+ "p162": {
+  "caption": null,
+  "text": null
+ },
+ "p163": {
+  "caption": null,
+  "text": null
+ },
+ "p164": {
+  "caption": null,
+  "text": null
+ },
+ "p165": {
+  "caption": null,
+  "text": null
+ },
+ "p166": {
+  "caption": null,
+  "text": null
+ },
+ "p167": {
+  "caption": null,
+  "text": null
+ },
+ "p168": {
+  "caption": null,
+  "text": null
+ },
+ "p169": {
+  "caption": null,
+  "text": null
+ },
+ "p170": {
+  "caption": null,
+  "text": null
+ },
+ "p171": {
+  "caption": null,
+  "text": null
+ },
+ "p172": {
+  "caption": null,
+  "text": null
+ },
+ "p173": {
+  "caption": null,
+  "text": null
+ },
+ "p174": {
+  "caption": null,
+  "text": null
+ },
+ "p175": {
+  "caption": null,
+  "text": null
+ },
+ "p176": {
+  "caption": null,
+  "text": null
+ },
+ "p177": {
+  "caption": null,
+  "text": null
+ },
+ "p178": {
+  "caption": null,
+  "text": null
+ },
+ "p179": {
+  "caption": null,
+  "text": null
+ },
+ "p180": {
+  "caption": null,
+  "text": null
+ },
+ "p181": {
+  "caption": null,
+  "text": null
+ },
+ "p182": {
+  "caption": null,
+  "text": null
+ },
+ "p183": {
+  "caption": null,
+  "text": null
+ },
+ "p184": {
+  "caption": null,
+  "text": null
+ },
+ "p185": {
+  "caption": null,
+  "text": null
+ },
+ "p186": {
+  "caption": null,
+  "text": null
+ },
+ "p187": {
+  "caption": null,
+  "text": null
+ },
+ "p188": {
+  "caption": null,
+  "text": null
+ },
+ "p189": {
+  "caption": null,
+  "text": null
+ },
+ "p190": {
+  "caption": null,
+  "text": null
+ },
+ "p191": {
+  "caption": null,
+  "text": null
+ },
+ "p192": {
+  "caption": "إحنا مش خايفين من الوحش، إحنا خايفين نصدّق الحلو.\n\n#ما_وراء_الفكرة_والوعي #خواطر #اقتباسات #كلام_يستاهل #وعي",
+  "text": null
+ },
+ "p193": {
+  "caption": "اللي دفعته مش هيرجع، بس إنك تعرف توقف هو اللي يرجّعك.\n\n#ما_وراء_الفكرة_والوعي #خواطر #اقتباسات #كلام_يستاهل #وعي",
+  "text": null
+ },
+ "dreamina-mini.mp4": {
+  "caption": null,
+  "text": null
+ },
+ "falcon-reel-24s.mp4": {
+  "caption": null,
+  "text": null
+ },
+ "korsi.mp4": {
+  "caption": null,
+  "text": null
+ },
+ "muse-test.mp4": {
+  "caption": null,
+  "text": null
+ },
+ "p145-reel.mp4": {
+  "caption": "مش كل حاجة محتاجة تتقال\nفيه حاجات بتتظبط وإنت ساكت\n\n#ما_وراء_الفكرة_والوعي #خواطر #اقتباسات #كلام_يستاهل #وعي",
+  "text": "مش كل حاجة محتاجة تتقال\nفيه حاجات بتتظبط وإنت ساكت\nوالسكات ساعات بيقول أكتر."
+ },
+ "reel-door.mp4": {
+  "caption": null,
+  "text": null
+ },
+ "reel-facade.mp4": {
+  "caption": null,
+  "text": null
+ },
+ "reel-fridge.mp4": {
+  "caption": null,
+  "text": null
+ },
+ "reel-highway.mp4": {
+  "caption": null,
+  "text": null
+ },
+ "reel-korsi-text.mp4": {
+  "caption": null,
+  "text": null
+ },
+ "reel-message.mp4": {
+  "caption": null,
+  "text": null
+ },
+ "reel-mirror.mp4": {
+  "caption": null,
+  "text": null
+ },
+ "reel-msg-final.mp4": {
+  "caption": null,
+  "text": null
+ },
+ "reel-p103-ma7adsh-shafni.mp4": {
+  "caption": null,
+  "text": null
+ },
+ "reel-p104-el-tarqa.mp4": {
+  "caption": null,
+  "text": null
+ },
+ "reel-p105-el-telefon.mp4": {
+  "caption": null,
+  "text": null
+ },
+ "reel-radio.mp4": {
+  "caption": null,
+  "text": null
+ },
+ "reel-rain.mp4": {
+  "caption": null,
+  "text": null
+ },
+ "reel-rewyat.mp4": {
+  "caption": "الحياة بتديك الصفحة وتسيبهالك مفتوحة.\nاللي بيكتبها حد تاني، وإنت بس بتقلّب.\n\n#ما_وراء_الفكرة_والوعي #الروايات #خواطر #كلام_يستاهل #وعي",
+  "text": null
+ },
+ "reel-salam.mp4": {
+  "caption": "في سلام بيموت في ثانية، مش لأن حد زعل، لأن حد مشّي.\nوأنا لسه واقف في مكاني بسلّم على اللي مشّي.\n\n#ما_وراء_الفكرة_والوعي #خواطر #سلام_داخلي #الشارع",
+  "text": null
+ },
+ "reel-sharek.mp4": {
+  "caption": "المشي عكس الناس مش شجاعة، ساعات يكون بس إنك مش عارف تمشي معاهم.\nولو لقيت نفسك لوحدك في شارع كله بيمشي في اتجاه تاني، متخافش: إنت مش تايه، إنت بس لسه بتدور على طريقك.\n\n#ما_وراء_الفكرة_والوعي #خواطر #وعي #كلام_يستاهل",
+  "text": null
+ },
+ "reel-shobak.mp4": {
+  "caption": "كل مرة بتفتح الشباك، بتحس إن الهوا هيغيّر حاجة.\nوبتقفله، وتلاقي اللي اتغيّر هو انت.\n\n#ما_وراء_الفكرة_والوعي #الهوا #خواطر #سلام_داخلي",
+  "text": null
+ },
+ "reel-silhouette.mp4": {
+  "caption": null,
+  "text": null
+ },
+ "reel-street-walk.mp4": {
+  "caption": null,
+  "text": null
+ },
+ "reel-street.mp4": {
+  "caption": null,
+  "text": null
+ },
+ "reel-topic-car.mp4": {
+  "caption": null,
+  "text": null
+ },
+ "reel-topic-coffee.mp4": {
+  "caption": null,
+  "text": null
+ },
+ "reel-topic-oldphoto.mp4": {
+  "caption": null,
+  "text": null
+ },
+ "reel-topic-rain.mp4": {
+  "caption": null,
+  "text": null
+ },
+ "reel-topic-sea.mp4": {
+  "caption": null,
+  "text": null
+ },
+ "reel-topic-station.mp4": {
+  "caption": null,
+  "text": null
+ },
+ "reel-train.mp4": {
+  "caption": null,
+  "text": null
+ },
+ "reel-umbrella-v1.mp4": {
+  "caption": null,
+  "text": null
+ },
+ "reel-vacation.mp4": {
+  "caption": null,
+  "text": null
+ },
+ "reel-voice.mp4": {
+  "caption": null,
+  "text": null
+ },
+ "reel-wall.mp4": {
+  "caption": null,
+  "text": null
+ },
+ "reel-window-v3.mp4": {
+  "caption": null,
+  "text": null
+ },
+ "reel2-sea-wave.mp4": {
+  "caption": null,
+  "text": null
+ }
+}
