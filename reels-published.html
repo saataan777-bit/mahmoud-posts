@@ -64,9 +64,15 @@
   .rnav .n { font-size:12px; font-weight:700; background:rgba(255,255,255,.16); border-radius:999px;
               padding:2px 8px; }
   .rnav a:not(.on) .n { background:#22282d; color:#9ecbff; }
-  .back { text-align:center; margin:10px 0 16px; font-size:12.5px; }
+  .back { text-align:center; margin:10px 0 4px; font-size:12.5px; }
   .back a { color:#8b969d; text-decoration:none; }
   .gnote { text-align:center; font-size:12px; color:var(--dim); margin:0 0 16px; padding:0 6px; }
+  .sec { max-width:560px; margin:0 auto; }
+  .sec h2 { display:flex; align-items:center; justify-content:center; gap:8px;
+             font-size:17px; font-weight:700; margin:24px 0 12px; color:#cdd4d9; }
+  .sec h2 .sn { font-size:12px; font-weight:700; background:#22282d; border:1px solid var(--line);
+                 border-radius:999px; padding:3px 10px; color:#9ecbff; }
+  .sec-reels h2 { color:#ffd479; }
   .pub { display:block; width:calc(100% - 24px); margin:0 12px 12px; padding:12px 14px;
           font-family:inherit; font-size:15px; font-weight:700; border-radius:12px;
           background:#22282d; color:#cdd4d9; border:1px solid #2f373e; }
@@ -83,7 +89,10 @@
     <a href="reels-published.html" class="on">تم النشر <span class="n" id="n-pub">63</span></a>
   </nav>
   <p class="back"><a href="index.html">كل الملفات</a></p>
-  <div id="list">
+
+  <section class="sec sec-reels">
+    <h2>ريلز <span class="sn" id="sec-reel-n">5</span></h2>
+    <div id="list">
 <article class="card" data-t="reel" data-key="downloads/reel-chair.mp4" data-num="1" data-pub="0">
     <div class="row"><span class="badge b-reel">ريل</span><span class="name">ريل الكرسي</span><span class="meta">5.3 ميجا · 0:10</span></div>
     <div class="mwrap"><video class="media media-reel" poster="" data-poster="posters/reel-chair.jpg" preload="none" playsinline controls aria-label="ريل الكرسي" src="downloads/reel-chair.mp4"></video><span class="rnum rnum-tl">01 · chair</span></div>
@@ -576,8 +585,947 @@
 
       <button class="pub" data-key="v01.mp4" data-state="pub">رجّعه</button>
   </article>
-  </div>
-  <p class="empty" id="empty">مفيش حاجة هنا دلوقتي.</p>
+    </div>
+    <p class="empty" id="empty">مفيش ريلز هنا دلوقتي.</p>
+  </section>
+
+  <section class="sec sec-posts">
+    <h2>بوستات <span class="sn">123</span></h2>
+    <div id="posts">
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 195</span><span class="meta">178 كيلو</span></div>
+    <img class="media" src="p195.jpg" alt="بوست 195" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p195.jpg" download="p195.jpg">تحميل الصورة</a>
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 194</span><span class="meta">172 كيلو</span></div>
+    <img class="media" src="p194.jpg" alt="بوست 194" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p194.jpg" download="p194.jpg">تحميل الصورة</a>
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 193</span><span class="meta">653 كيلو</span></div>
+    <img class="media" src="p193.jpg" alt="بوست 193" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p193.jpg" download="p193.jpg">تحميل الصورة</a>
+    <div class="cap">
+      <button class="copy" type="button" aria-label="كوبي الكابشن">كوبي</button>
+      <p class="cap-text">اللي دفعته مش هيرجع، بس إنك تعرف توقف هو اللي يرجّعك.
+
+#ما_وراء_الفكرة_والوعي #خواطر #اقتباسات #كلام_يستاهل #وعي</p>
+    </div>
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 192</span><span class="meta">715 كيلو</span></div>
+    <img class="media" src="p192.jpg" alt="بوست 192" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p192.jpg" download="p192.jpg">تحميل الصورة</a>
+    <div class="cap">
+      <button class="copy" type="button" aria-label="كوبي الكابشن">كوبي</button>
+      <p class="cap-text">إحنا مش خايفين من الوحش، إحنا خايفين نصدّق الحلو.
+
+#ما_وراء_الفكرة_والوعي #خواطر #اقتباسات #كلام_يستاهل #وعي</p>
+    </div>
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 191</span><span class="meta">698 كيلو</span></div>
+    <img class="media" src="p191.jpg" alt="بوست 191" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p191.jpg" download="p191.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 190</span><span class="meta">94 كيلو</span></div>
+    <img class="media" src="p190.jpg" alt="بوست 190" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p190.jpg" download="p190.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 189</span><span class="meta">61 كيلو</span></div>
+    <img class="media" src="p189.jpg" alt="بوست 189" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p189.jpg" download="p189.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 101</span><span class="meta">101 كيلو</span></div>
+    <img class="media" src="p101.jpg" alt="بوست 101" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p101.jpg" download="p101.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 100</span><span class="meta">115 كيلو</span></div>
+    <img class="media" src="p100.jpg" alt="بوست 100" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p100.jpg" download="p100.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 98</span><span class="meta">164 كيلو</span></div>
+    <img class="media" src="p98.jpg" alt="بوست 98" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p98.jpg" download="p98.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 97</span><span class="meta">156 كيلو</span></div>
+    <img class="media" src="p97.jpg" alt="بوست 97" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p97.jpg" download="p97.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 96</span><span class="meta">173 كيلو</span></div>
+    <img class="media" src="p96.jpg" alt="بوست 96" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p96.jpg" download="p96.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 95</span><span class="meta">132 كيلو</span></div>
+    <img class="media" src="p95.jpg" alt="بوست 95" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p95.jpg" download="p95.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 91</span><span class="meta">152 كيلو</span></div>
+    <img class="media" src="p91.jpg" alt="بوست 91" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p91.jpg" download="p91.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 90</span><span class="meta">179 كيلو</span></div>
+    <img class="media" src="p90.jpg" alt="بوست 90" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p90.jpg" download="p90.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 89</span><span class="meta">168 كيلو</span></div>
+    <img class="media" src="p89.jpg" alt="بوست 89" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p89.jpg" download="p89.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 88</span><span class="meta">169 كيلو</span></div>
+    <img class="media" src="p88.jpg" alt="بوست 88" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p88.jpg" download="p88.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 86</span><span class="meta">168 كيلو</span></div>
+    <img class="media" src="p86.jpg" alt="بوست 86" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p86.jpg" download="p86.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 87</span><span class="meta">169 كيلو</span></div>
+    <img class="media" src="p87.jpg" alt="بوست 87" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p87.jpg" download="p87.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 85</span><span class="meta">166 كيلو</span></div>
+    <img class="media" src="p85.jpg" alt="بوست 85" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p85.jpg" download="p85.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 84</span><span class="meta">155 كيلو</span></div>
+    <img class="media" src="p84.jpg" alt="بوست 84" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p84.jpg" download="p84.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 83</span><span class="meta">175 كيلو</span></div>
+    <img class="media" src="p83.jpg" alt="بوست 83" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p83.jpg" download="p83.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 82</span><span class="meta">179 كيلو</span></div>
+    <img class="media" src="p82.jpg" alt="بوست 82" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p82.jpg" download="p82.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 80</span><span class="meta">174 كيلو</span></div>
+    <img class="media" src="p80.jpg" alt="بوست 80" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p80.jpg" download="p80.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 79</span><span class="meta">169 كيلو</span></div>
+    <img class="media" src="p79.jpg" alt="بوست 79" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p79.jpg" download="p79.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 78</span><span class="meta">174 كيلو</span></div>
+    <img class="media" src="p78.jpg" alt="بوست 78" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p78.jpg" download="p78.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 50</span><span class="meta">177 كيلو</span></div>
+    <img class="media" src="p50.jpg" alt="بوست 50" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p50.jpg" download="p50.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 49</span><span class="meta">176 كيلو</span></div>
+    <img class="media" src="p49.jpg" alt="بوست 49" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p49.jpg" download="p49.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 48</span><span class="meta">174 كيلو</span></div>
+    <img class="media" src="p48.jpg" alt="بوست 48" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p48.jpg" download="p48.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 47</span><span class="meta">176 كيلو</span></div>
+    <img class="media" src="p47.jpg" alt="بوست 47" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p47.jpg" download="p47.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 46</span><span class="meta">174 كيلو</span></div>
+    <img class="media" src="p46.jpg" alt="بوست 46" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p46.jpg" download="p46.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 44</span><span class="meta">169 كيلو</span></div>
+    <img class="media" src="p44.jpg" alt="بوست 44" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p44.jpg" download="p44.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 43</span><span class="meta">170 كيلو</span></div>
+    <img class="media" src="p43.jpg" alt="بوست 43" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p43.jpg" download="p43.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 42</span><span class="meta">178 كيلو</span></div>
+    <img class="media" src="p42.jpg" alt="بوست 42" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p42.jpg" download="p42.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 41</span><span class="meta">178 كيلو</span></div>
+    <img class="media" src="p41.jpg" alt="بوست 41" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p41.jpg" download="p41.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 40</span><span class="meta">176 كيلو</span></div>
+    <img class="media" src="p40.jpg" alt="بوست 40" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p40.jpg" download="p40.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 39</span><span class="meta">175 كيلو</span></div>
+    <img class="media" src="p39.jpg" alt="بوست 39" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p39.jpg" download="p39.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 38</span><span class="meta">172 كيلو</span></div>
+    <img class="media" src="p38.jpg" alt="بوست 38" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p38.jpg" download="p38.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 37</span><span class="meta">167 كيلو</span></div>
+    <img class="media" src="p37.jpg" alt="بوست 37" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p37.jpg" download="p37.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 36</span><span class="meta">173 كيلو</span></div>
+    <img class="media" src="p36.jpg" alt="بوست 36" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p36.jpg" download="p36.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 35</span><span class="meta">178 كيلو</span></div>
+    <img class="media" src="p35.jpg" alt="بوست 35" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p35.jpg" download="p35.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 34</span><span class="meta">172 كيلو</span></div>
+    <img class="media" src="p34.jpg" alt="بوست 34" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p34.jpg" download="p34.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 33</span><span class="meta">177 كيلو</span></div>
+    <img class="media" src="p33.jpg" alt="بوست 33" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p33.jpg" download="p33.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 188</span><span class="meta">166 كيلو</span></div>
+    <img class="media" src="p188.jpg" alt="بوست 188" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p188.jpg" download="p188.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 187</span><span class="meta">170 كيلو</span></div>
+    <img class="media" src="p187.jpg" alt="بوست 187" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p187.jpg" download="p187.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 186</span><span class="meta">173 كيلو</span></div>
+    <img class="media" src="p186.jpg" alt="بوست 186" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p186.jpg" download="p186.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 185</span><span class="meta">169 كيلو</span></div>
+    <img class="media" src="p185.jpg" alt="بوست 185" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p185.jpg" download="p185.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 184</span><span class="meta">180 كيلو</span></div>
+    <img class="media" src="p184.jpg" alt="بوست 184" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p184.jpg" download="p184.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 183</span><span class="meta">173 كيلو</span></div>
+    <img class="media" src="p183.jpg" alt="بوست 183" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p183.jpg" download="p183.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 182</span><span class="meta">176 كيلو</span></div>
+    <img class="media" src="p182.jpg" alt="بوست 182" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p182.jpg" download="p182.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 181</span><span class="meta">177 كيلو</span></div>
+    <img class="media" src="p181.jpg" alt="بوست 181" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p181.jpg" download="p181.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 180</span><span class="meta">172 كيلو</span></div>
+    <img class="media" src="p180.jpg" alt="بوست 180" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p180.jpg" download="p180.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 179</span><span class="meta">178 كيلو</span></div>
+    <img class="media" src="p179.jpg" alt="بوست 179" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p179.jpg" download="p179.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 178</span><span class="meta">155 كيلو</span></div>
+    <img class="media" src="p178.jpg" alt="بوست 178" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p178.jpg" download="p178.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 177</span><span class="meta">149 كيلو</span></div>
+    <img class="media" src="p177.jpg" alt="بوست 177" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p177.jpg" download="p177.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 176</span><span class="meta">172 كيلو</span></div>
+    <img class="media" src="p176.jpg" alt="بوست 176" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p176.jpg" download="p176.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 175</span><span class="meta">171 كيلو</span></div>
+    <img class="media" src="p175.jpg" alt="بوست 175" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p175.jpg" download="p175.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 174</span><span class="meta">173 كيلو</span></div>
+    <img class="media" src="p174.jpg" alt="بوست 174" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p174.jpg" download="p174.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 173</span><span class="meta">174 كيلو</span></div>
+    <img class="media" src="p173.jpg" alt="بوست 173" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p173.jpg" download="p173.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 172</span><span class="meta">170 كيلو</span></div>
+    <img class="media" src="p172.jpg" alt="بوست 172" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p172.jpg" download="p172.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 171</span><span class="meta">171 كيلو</span></div>
+    <img class="media" src="p171.jpg" alt="بوست 171" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p171.jpg" download="p171.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 170</span><span class="meta">167 كيلو</span></div>
+    <img class="media" src="p170.jpg" alt="بوست 170" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p170.jpg" download="p170.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 169</span><span class="meta">172 كيلو</span></div>
+    <img class="media" src="p169.jpg" alt="بوست 169" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p169.jpg" download="p169.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 168</span><span class="meta">171 كيلو</span></div>
+    <img class="media" src="p168.jpg" alt="بوست 168" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p168.jpg" download="p168.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 167</span><span class="meta">174 كيلو</span></div>
+    <img class="media" src="p167.jpg" alt="بوست 167" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p167.jpg" download="p167.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 166</span><span class="meta">173 كيلو</span></div>
+    <img class="media" src="p166.jpg" alt="بوست 166" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p166.jpg" download="p166.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 165</span><span class="meta">170 كيلو</span></div>
+    <img class="media" src="p165.jpg" alt="بوست 165" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p165.jpg" download="p165.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 164</span><span class="meta">170 كيلو</span></div>
+    <img class="media" src="p164.jpg" alt="بوست 164" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p164.jpg" download="p164.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 163</span><span class="meta">159 كيلو</span></div>
+    <img class="media" src="p163.jpg" alt="بوست 163" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p163.jpg" download="p163.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 162</span><span class="meta">174 كيلو</span></div>
+    <img class="media" src="p162.jpg" alt="بوست 162" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p162.jpg" download="p162.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 161</span><span class="meta">167 كيلو</span></div>
+    <img class="media" src="p161.jpg" alt="بوست 161" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p161.jpg" download="p161.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 160</span><span class="meta">171 كيلو</span></div>
+    <img class="media" src="p160.jpg" alt="بوست 160" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p160.jpg" download="p160.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 159</span><span class="meta">164 كيلو</span></div>
+    <img class="media" src="p159.jpg" alt="بوست 159" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p159.jpg" download="p159.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 158</span><span class="meta">170 كيلو</span></div>
+    <img class="media" src="p158.jpg" alt="بوست 158" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p158.jpg" download="p158.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 157</span><span class="meta">175 كيلو</span></div>
+    <img class="media" src="p157.jpg" alt="بوست 157" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p157.jpg" download="p157.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 148</span><span class="meta">172 كيلو</span></div>
+    <img class="media" src="p148.jpg" alt="بوست 148" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p148.jpg" download="p148.jpg">تحميل الصورة</a>
+    <div class="cap">
+      <button class="copy" type="button" aria-label="كوبي الكابشن">كوبي</button>
+      <p class="cap-text">مش كل حاجة مش شايفها تبقى مش موجودة.
+فيه حاجات بتفضل معاك وإنت مغمّض.
+
+#ما_وراء_الفكرة_والوعي #خواطر #وعي</p>
+    </div>
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 156</span><span class="meta">164 كيلو</span></div>
+    <img class="media" src="p156.jpg" alt="بوست 156" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p156.jpg" download="p156.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 154</span><span class="meta">175 كيلو</span></div>
+    <img class="media" src="p154.jpg" alt="بوست 154" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p154.jpg" download="p154.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 153</span><span class="meta">172 كيلو</span></div>
+    <img class="media" src="p153.jpg" alt="بوست 153" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p153.jpg" download="p153.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 152</span><span class="meta">176 كيلو</span></div>
+    <img class="media" src="p152.jpg" alt="بوست 152" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p152.jpg" download="p152.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 151</span><span class="meta">174 كيلو</span></div>
+    <img class="media" src="p151.jpg" alt="بوست 151" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p151.jpg" download="p151.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 150</span><span class="meta">169 كيلو</span></div>
+    <img class="media" src="p150.jpg" alt="بوست 150" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p150.jpg" download="p150.jpg">تحميل الصورة</a>
+    <div class="cap">
+      <button class="copy" type="button" aria-label="كوبي الكابشن">كوبي</button>
+      <p class="cap-text">مش كل واحد ساكن معناه إنه مرتاح. في ناس بتحترق سنين وبتتعلم تعيش بالدخان.
+
+#ما_وراء_الفكرة_والوعي #خواطر #اقتباسات #كلام_يستاهل #وعي</p>
+    </div>
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 147</span><span class="meta">176 كيلو</span></div>
+    <img class="media" src="p147.jpg" alt="بوست 147" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p147.jpg" download="p147.jpg">تحميل الصورة</a>
+    <div class="cap">
+      <button class="copy" type="button" aria-label="كوبي الكابشن">كوبي</button>
+      <p class="cap-text">مش كل مرة تكمّل فيها تكون قوية.
+ساعات أقوى حاجة تعملها إنك تسيب مكان مش بتاعك وتمشي.
+
+#ما_وراء_الفكرة_والوعي #خواطر #وعي</p>
+    </div>
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 146</span><span class="meta">173 كيلو</span></div>
+    <img class="media" src="p146.jpg" alt="بوست 146" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p146.jpg" download="p146.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 145</span><span class="meta">328 كيلو</span></div>
+    <img class="media" src="p145.jpg" alt="بوست 145" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p145.jpg" download="p145.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 144</span><span class="meta">165 كيلو</span></div>
+    <img class="media" src="p144.jpg" alt="بوست 144" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p144.jpg" download="p144.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 143</span><span class="meta">172 كيلو</span></div>
+    <img class="media" src="p143.jpg" alt="بوست 143" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p143.jpg" download="p143.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 140</span><span class="meta">165 كيلو</span></div>
+    <img class="media" src="p140.jpg" alt="بوست 140" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p140.jpg" download="p140.jpg">تحميل الصورة</a>
+    <div class="cap">
+      <button class="copy" type="button" aria-label="كوبي الكابشن">كوبي</button>
+      <p class="cap-text">اللي بيحس بجد مش محتاج يتكلم حلو، كلامه بيبان في اللي بيعمله.
+وخد بالك من اللي كلامه حلو في كل مرة: ساعات ده مش إحساس، ده تدريب.
+
+#ما_وراء_الفكرة_والوعي #العلاقات #خواطر #وعي</p>
+    </div>
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 142</span><span class="meta">174 كيلو</span></div>
+    <img class="media" src="p142.jpg" alt="بوست 142" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p142.jpg" download="p142.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 141</span><span class="meta">165 كيلو</span></div>
+    <img class="media" src="p141.jpg" alt="بوست 141" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p141.jpg" download="p141.jpg">تحميل الصورة</a>
+    <div class="cap">
+      <button class="copy" type="button" aria-label="كوبي الكابشن">كوبي</button>
+      <p class="cap-text">الخسارة الحقيقية مش اللي بيمشي.
+اللي يقعد جنبك ويستنى فيك تقع، وأول ما تشوفه بترتاح.
+
+#ما_وراء_الفكرة_والوعي #الخسارة #خواطر #وعي</p>
+    </div>
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 139</span><span class="meta">174 كيلو</span></div>
+    <img class="media" src="p139.jpg" alt="بوست 139" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p139.jpg" download="p139.jpg">تحميل الصورة</a>
+    <div class="cap">
+      <button class="copy" type="button" aria-label="كوبي الكابشن">كوبي</button>
+      <p class="cap-text">اللي مشي مكانش بيهرب من حاجة، كان بيهرب من نسخة كان هيبقى مجبر يعيشها.
+المسافة مش في الكيلومترات، المسافة في القرار.
+
+#ما_وراء_الفكرة_والوعي #قرارات #خواطر #وعي</p>
+    </div>
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 138</span><span class="meta">174 كيلو</span></div>
+    <img class="media" src="p138.jpg" alt="بوست 138" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p138.jpg" download="p138.jpg">تحميل الصورة</a>
+    <div class="cap">
+      <button class="copy" type="button" aria-label="كوبي الكابشن">كوبي</button>
+      <p class="cap-text">الكرسي الفاضي مش بيوجع في أول يوم، بيوجع بعد شهر لما تلاقي نفسك بتعدي عليه من غير ما تبص.
+ولو بقيت مرتاح لغياب حد، خد بالك: ده مش سلام، ده تعب اتعود.
+
+#ما_وراء_الفكرة_والوعي #الغياب #خواطر #وعي</p>
+    </div>
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 137</span><span class="meta">171 كيلو</span></div>
+    <img class="media" src="p137.jpg" alt="بوست 137" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p137.jpg" download="p137.jpg">تحميل الصورة</a>
+    <div class="cap">
+      <button class="copy" type="button" aria-label="كوبي الكابشن">كوبي</button>
+      <p class="cap-text">الحد اللي حطيته مش هو اللي زعّله، هو كان متضايق إنه بقى فيه حد أصلاً.
+مش كل زعل معناه إنك غلطت.
+
+#ما_وراء_الفكرة_والوعي #الحدود #الاحترام #خواطر</p>
+    </div>
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 136</span><span class="meta">122 كيلو</span></div>
+    <img class="media" src="p136.jpg" alt="بوست 136" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p136.jpg" download="p136.jpg">تحميل الصورة</a>
+    <div class="cap">
+      <button class="copy" type="button" aria-label="كوبي الكابشن">كوبي</button>
+      <p class="cap-text">في ناس مش بتاخد منك حاجة، هي بس بتخلّيك حاسس إنك مديون.
+الذنب اللي بيحسّسوك بيه مش دليل إنك غلطت، ده أداة.
+
+#ما_وراء_الفكرة_والوعي #الذنب #الحدود #خواطر</p>
+    </div>
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 135</span><span class="meta">166 كيلو</span></div>
+    <img class="media" src="p135.jpg" alt="بوست 135" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p135.jpg" download="p135.jpg">تحميل الصورة</a>
+    <div class="cap">
+      <button class="copy" type="button" aria-label="كوبي الكابشن">كوبي</button>
+      <p class="cap-text">مش هفضل أشرح نفسي لحد ما حد يقتنع.
+اللي عايز يشوف هيتفرج، وأنا هاخد راحتي بعيد.
+
+#ما_وراء_الفكرة_والوعي #الراحة #الحدود #خواطر</p>
+    </div>
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 134</span><span class="meta">111 كيلو</span></div>
+    <img class="media" src="p134.jpg" alt="بوست 134" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p134.jpg" download="p134.jpg">تحميل الصورة</a>
+    <div class="cap">
+      <button class="copy" type="button" aria-label="كوبي الكابشن">كوبي</button>
+      <p class="cap-text">مش كل سؤال جاي عشان يفهم. فيه سؤال جاي يستنزفك وخلاص.
+البديهي مبيتشرحش، واللي بيطلب شرحه مش محتاج الشرح، محتاج وقتك.
+
+#ما_وراء_الفكرة_والوعي #الحدود #الطاقة #خواطر</p>
+    </div>
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 133</span><span class="meta">142 كيلو</span></div>
+    <img class="media" src="p133.jpg" alt="بوست 133" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p133.jpg" download="p133.jpg">تحميل الصورة</a>
+    <div class="cap">
+      <button class="copy" type="button" aria-label="كوبي الكابشن">كوبي</button>
+      <p class="cap-text">السرعة مش مقياس. اللي بيشوف أبعد بيمشي أبطأ، وبيمشي صح.
+اللي شفتهم وانت ساكت هو اللي خلاك توصل، مش اللي اتكلموا أسرع منك.
+
+#ما_وراء_الفكرة_والوعي #الوقت #الوعي #خواطر</p>
+    </div>
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 132</span><span class="meta">172 كيلو</span></div>
+    <img class="media" src="p132.jpg" alt="بوست 132" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p132.jpg" download="p132.jpg">تحميل الصورة</a>
+    <div class="cap">
+      <button class="copy" type="button" aria-label="كوبي الكابشن">كوبي</button>
+      <p class="cap-text">ماحدش شاف اللي خسرته، ولا شاف اليوم اللي بعده.
+الفرق إنك بقيت واقف لوحدك، وبقيت مرتاح في الوقفة دي.
+
+#ما_وراء_الفكرة_والوعي #الخسارة #خواطر #وعي</p>
+    </div>
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 131</span><span class="meta">159 كيلو</span></div>
+    <img class="media" src="p131.jpg" alt="بوست 131" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p131.jpg" download="p131.jpg">تحميل الصورة</a>
+    <div class="cap">
+      <button class="copy" type="button" aria-label="كوبي الكابشن">كوبي</button>
+      <p class="cap-text">اللي بيقلّلك وانت موجود، مش هيعلى قيمتك وانت بعيد.
+سيب المكان، مش نفسك.
+
+#ما_وراء_الفكرة_والوعي #الاحترام #الحدود #خواطر</p>
+    </div>
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 130</span><span class="meta">148 كيلو</span></div>
+    <img class="media" src="p130.jpg" alt="بوست 130" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p130.jpg" download="p130.jpg">تحميل الصورة</a>
+    <div class="cap">
+      <button class="copy" type="button" aria-label="كوبي الكابشن">كوبي</button>
+      <p class="cap-text">مفيش كلام هيفهمه اللي عمره ما جرّب.
+سيب اللي مش فاهم، وخُد اللي حسّ.
+
+#ما_وراء_الفكرة_والوعي #الوجع #الفهم #خواطر</p>
+    </div>
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 129</span><span class="meta">141 كيلو</span></div>
+    <img class="media" src="p129.jpg" alt="بوست 129" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p129.jpg" download="p129.jpg">تحميل الصورة</a>
+    <div class="cap">
+      <button class="copy" type="button" aria-label="كوبي الكابشن">كوبي</button>
+      <p class="cap-text">اللي في البوستر مش انت، ده اللي رسموه.
+وانت واقف جنبه، وباصص في حتة تانية خالص.
+
+#ما_وراء_الفكرة_والوعي #الصورة #خواطر #سلام_داخلي</p>
+    </div>
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 123</span><span class="meta">158 كيلو</span></div>
+    <img class="media" src="p123.jpg" alt="بوست 123" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p123.jpg" download="p123.jpg">تحميل الصورة</a>
+    <div class="cap">
+      <button class="copy" type="button" aria-label="كوبي الكابشن">كوبي</button>
+      <p class="cap-text">الصوت اللي بيفضل شغال بالليل
+هو اللي انت مش عايز تسمعه.
+
+#ما_وراء_الفكرة_والوعي #الليل #سلام_النفس #المرسى #خواطر</p>
+    </div>
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 128</span><span class="meta">164 كيلو</span></div>
+    <img class="media" src="p128.jpg" alt="بوست 128" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p128.jpg" download="p128.jpg">تحميل الصورة</a>
+    <div class="cap">
+      <button class="copy" type="button" aria-label="كوبي الكابشن">كوبي</button>
+      <p class="cap-text">اللي بتخسره وسط الطريق، أهون من اللي هتخسره من نفسك.
+والمرايا اللي اتكسرت، مش هتقولك حاجة غير الحقيقة.
+
+#ما_وراء_الفكرة_والوعي #الحقيقة #خواطر #سلام_داخلي</p>
+    </div>
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 127</span><span class="meta">179 كيلو</span></div>
+    <img class="media" src="p127.jpg" alt="بوست 127" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p127.jpg" download="p127.jpg">تحميل الصورة</a>
+    <div class="cap">
+      <button class="copy" type="button" aria-label="كوبي الكابشن">كوبي</button>
+      <p class="cap-text">الصبح بيعدّي عليك وانت واقف.
+بتاكل، بتنام، بتتنفس — والباقي ماشي لوحده.
+
+#ما_وراء_الفكرة_والوعي #الروح #خواطر #سلام_داخلي</p>
+    </div>
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 126</span><span class="meta">143 كيلو</span></div>
+    <img class="media" src="p126.jpg" alt="بوست 126" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p126.jpg" download="p126.jpg">تحميل الصورة</a>
+    <div class="cap">
+      <button class="copy" type="button" aria-label="كوبي الكابشن">كوبي</button>
+      <p class="cap-text">اللي بتشوفوه مني ده اللي سمحت ليكم تشوفوه، مش كل اللي عندي.
+في باب فيّا مقفول، ومش عشان حد مش قادر يفتحه، عشان أنا اللي مخليّه مقفول.
+واللي عنده مفتاحه قليل، وأنا عارف مين.
+
+#ما_وراء_الفكرة_والوعي #الحدود #الخصوصية #خواطر</p>
+    </div>
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 125</span><span class="meta">159 كيلو</span></div>
+    <img class="media" src="p125.jpg" alt="بوست 125" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p125.jpg" download="p125.jpg">تحميل الصورة</a>
+    <div class="cap">
+      <button class="copy" type="button" aria-label="كوبي الكابشن">كوبي</button>
+      <p class="cap-text">في ناس ساكتة مش لأنها نسيت، لأنها فاكرة أكتر من اللازم.
+والفرق بين السكاتين كبير.
+
+#ما_وراء_الفكرة_والوعي #السكوت #خواطر #سلام_داخلي</p>
+    </div>
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 124</span><span class="meta">170 كيلو</span></div>
+    <img class="media" src="p124.jpg" alt="بوست 124" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p124.jpg" download="p124.jpg">تحميل الصورة</a>
+    <div class="cap">
+      <button class="copy" type="button" aria-label="كوبي الكابشن">كوبي</button>
+      <p class="cap-text">في نسخة مني لسه واقفة في نص الطريق، وكل مرة بعدّي بأقول لها آسف.
+مش ندم، بس في حاجة اتأخرت.
+
+#ما_وراء_الفكرة_والوعي #الطريق #خواطر #سلام_داخلي</p>
+    </div>
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 119</span><span class="meta">97 كيلو</span></div>
+    <img class="media" src="p119.jpg" alt="بوست 119" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p119.jpg" download="p119.jpg">تحميل الصورة</a>
+    <div class="cap">
+      <button class="copy" type="button" aria-label="كوبي الكابشن">كوبي</button>
+      <p class="cap-text">مش كل حد عايز يوصلك بيستاهل يوصلك.
+وفي زعل أرحم من وصل.
+وإمتى آخر مرة بعدت عن حد وانت مرتاح؟
+#ما_وراء_الفكرة_والوعي #الحدود #خواطر #وعي #سلام_النفس</p>
+    </div>
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 122</span><span class="meta">166 كيلو</span></div>
+    <img class="media" src="p122.jpg" alt="بوست 122" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p122.jpg" download="p122.jpg">تحميل الصورة</a>
+    <div class="cap">
+      <button class="copy" type="button" aria-label="كوبي الكابشن">كوبي</button>
+      <p class="cap-text">في ناس بتفهم كل حاجة، وبعدين تقعد لوحدها.
+مش عشان حد وحش، عشان مفيش حد وصل معاها لنفس المكان.
+وانت، آخر مرة حد فهمك لآخر السكة؟
+
+#ما_وراء_الفكرة_والوعي #الوحدة #خواطر #وعي #سلام_النفس</p>
+    </div>
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 121</span><span class="meta">152 كيلو</span></div>
+    <img class="media" src="p121.jpg" alt="بوست 121" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p121.jpg" download="p121.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 120</span><span class="meta">154 كيلو</span></div>
+    <img class="media" src="p120.jpg" alt="بوست 120" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p120.jpg" download="p120.jpg">تحميل الصورة</a>
+    <div class="cap">
+      <button class="copy" type="button" aria-label="كوبي الكابشن">كوبي</button>
+      <p class="cap-text">اللي بيأذيك وانت بتحبه، محتاج مسافة مش تفسير.
+والمسافة مش كره، دي راحة.
+ومين اللي لسه واقف في حياتك ومحتاج مسافة؟
+#ما_وراء_الفكرة_والوعي #الحدود #خواطر #وعي #سلام_النفس</p>
+    </div>
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 118</span><span class="meta">153 كيلو</span></div>
+    <img class="media" src="p118.jpg" alt="بوست 118" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p118.jpg" download="p118.jpg">تحميل الصورة</a>
+    <div class="cap">
+      <button class="copy" type="button" aria-label="كوبي الكابشن">كوبي</button>
+      <p class="cap-text">السما دي مش عايزة منك حاجة.
+وكل اللي شايله في دماغك، من فوق هنا مش باين.
+وإمتى آخر مرة قعدت لوحدك كده من غير موبايل؟
+#ما_وراء_الفكرة_والوعي #خواطر #وعي #سكون #سلام_النفس</p>
+    </div>
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 117</span><span class="meta">138 كيلو</span></div>
+    <img class="media" src="p117.jpg" alt="بوست 117" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p117.jpg" download="p117.jpg">تحميل الصورة</a>
+    <div class="cap">
+      <button class="copy" type="button" aria-label="كوبي الكابشن">كوبي</button>
+      <p class="cap-text">مش بمشي عشان أخليك تحس إنك غلط، بمشي لما الدرس يبقى ليّا أنا.
+واللي بعده مش شغلي.
+وإمتى آخر مرة مشيت وانت مش زعلان، بس خلصت؟
+#ما_وراء_الفكرة_والوعي #الحدود #خواطر #وعي #سلام_النفس</p>
+    </div>
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 116</span><span class="meta">123 كيلو</span></div>
+    <img class="media" src="p116.jpg" alt="بوست 116" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p116.jpg" download="p116.jpg">تحميل الصورة</a>
+    <div class="cap">
+      <button class="copy" type="button" aria-label="كوبي الكابشن">كوبي</button>
+      <p class="cap-text">في ناس مش محتاجة إنقاذ، محتاجة حد يقف جنبها وهي بتغرق.
+وانت مش مسؤول تنقذ حد من نفسه.
+وإمتى آخر مرة حاولت تنقذ حد وانت اللي غرقت؟
+#ما_وراء_الفكرة_والوعي #الحدود #خواطر #وعي #سلام_النفس</p>
+    </div>
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 115</span><span class="meta">119 كيلو</span></div>
+    <img class="media" src="p115.jpg" alt="بوست 115" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p115.jpg" download="p115.jpg">تحميل الصورة</a>
+    <div class="cap">
+      <button class="copy" type="button" aria-label="كوبي الكابشن">كوبي</button>
+      <p class="cap-text">اللي بيقلل منك، مش محتاج إنك تثبتله حاجة.
+سيبك من اللي بيقيسك على مزاجه.
+وإمتى آخر مرة سكتّ فيها وانت عارف إنك صح؟
+#ما_وراء_الفكرة_والوعي #الكرامة #الحدود #خواطر #وعي</p>
+    </div>
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 114</span><span class="meta">160 كيلو</span></div>
+    <img class="media" src="p114.jpg" alt="بوست 114" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p114.jpg" download="p114.jpg">تحميل الصورة</a>
+    <div class="cap">
+      <button class="copy" type="button" aria-label="كوبي الكابشن">كوبي</button>
+      <p class="cap-text">اللي مش شايف اللي بتعمله، مش هيشوفه لو زوّدت.
+امتى آخر مرة مشيت من مكان حسّيت إنك مش متشاف فيه؟
+#ما_وراء_الفكرة_والوعي #خواطر #كلام_يستاهل #وعي #امشي</p>
+    </div>
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 113</span><span class="meta">169 كيلو</span></div>
+    <img class="media" src="p113.jpg" alt="بوست 113" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p113.jpg" download="p113.jpg">تحميل الصورة</a>
+    <div class="cap">
+      <button class="copy" type="button" aria-label="كوبي الكابشن">كوبي</button>
+      <p class="cap-text">أنا مش منطوي ولا معقّد… أنا بس بطّلت أشارك في كلام ملوش أصل.
+مين فهمك غلط بسبب سكوتك؟
+#ما_وراء_الفكرة_والوعي #خواطر #كلام_يستاهل #وعي #سكوت</p>
+    </div>
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 112</span><span class="meta">160 كيلو</span></div>
+    <img class="media" src="p112.jpg" alt="بوست 112" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p112.jpg" download="p112.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 111</span><span class="meta">175 كيلو</span></div>
+    <img class="media" src="p111.jpg" alt="بوست 111" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p111.jpg" download="p111.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 110</span><span class="meta">116 كيلو</span></div>
+    <img class="media" src="p110.jpg" alt="بوست 110" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p110.jpg" download="p110.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 109</span><span class="meta">120 كيلو</span></div>
+    <img class="media" src="p109.jpg" alt="بوست 109" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p109.jpg" download="p109.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 108</span><span class="meta">99 كيلو</span></div>
+    <img class="media" src="p108.jpg" alt="بوست 108" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p108.jpg" download="p108.jpg">تحميل الصورة</a>
+
+  </article>
+  <article class="card" data-t="post">
+    <div class="row"><span class="badge b-post">بوست 107</span><span class="meta">128 كيلو</span></div>
+    <img class="media" src="p107.jpg" alt="بوست 107" loading="lazy" width="1080" height="1350">
+    <a class="dl" href="p107.jpg" download="p107.jpg">تحميل الصورة</a>
+
+  </article>
+    </div>
+  </section>
+
   <p class="gnote">العلامة بتتحفظ على المتصفح ده بس — لو فتحت من جهاز تاني هتلاقي الحالة زي ما هي هنا.</p>
 <script>
 (function(){
@@ -587,18 +1535,20 @@
   function save(){ try{ localStorage.setItem(LS,JSON.stringify(state)); }catch(e){} }
   var cards=document.querySelectorAll('#list .card[data-key]');
   var nNew=document.getElementById('n-new'), nPub=document.getElementById('n-pub');
+  var secN=document.getElementById('sec-reel-n');
   var subn=document.getElementById('subn'), empty=document.getElementById('empty');
   function isPub(c){ return state[c.dataset.key]===true; }
   function refresh(){
-    var nu=0,np=0;
+    var nu=0,np=0,shown=0;
     Array.prototype.forEach.call(cards,function(c){
       if(isPub(c)) np++; else nu++;
       var show=(PAGE==='new') ? !isPub(c) : isPub(c);
-      c.style.display=show?'':'none';
+      c.style.display=show?'':'none'; if(show) shown++;
     });
     nNew.textContent=nu; nPub.textContent=np;
+    secN.textContent=shown;
     subn.textContent=(PAGE==='new'? nu+' ريل جاهز' : np+' ريل منشور');
-    empty.style.display=(PAGE==='new'? nu===0 : np===0)?'block':'none';
+    empty.style.display=shown?'none':'block';
   }
   Array.prototype.forEach.call(cards,function(c){
     if(!(c.dataset.key in state)) state[c.dataset.key]=(c.dataset.pub==='1');
